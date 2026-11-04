@@ -4,15 +4,18 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "faultdoctor"
-version = "0.1.0"
-description = "Zero-dependency CLI self-healing runtime: run a Python script, catch the crash, and patch the failing function with a local or cloud LLM (or a static AST heuristic)."
+version = "0.2.0"
+description = "Zero-dependency self-healing Python runtime: static pre-scan, crash diagnostics, AST slicing, and autonomous repair via local LLM (Ollama), cloud LLM (Groq/OpenAI), or deterministic AST heuristics. Usable as a CLI or importable library."
 requires-python = ">=3.8"
 dependencies = []
-keywords = ["debugging", "self-healing", "cli", "llm", "ast", "traceback"]
+keywords = ["debugging", "self-healing", "cli", "llm", "ast", "traceback", "static-analysis", "auto-repair"]
 classifiers = [
     "Programming Language :: Python :: 3",
     "Environment :: Console",
     "Topic :: Software Development :: Debuggers",
+    "Topic :: Software Development :: Quality Assurance",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: Apache Software License",
 ]
 
 [project.scripts]
